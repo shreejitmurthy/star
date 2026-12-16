@@ -1,3 +1,6 @@
 [submodule "star-test"]
 	path = star-test
 	url = https://github.com/shreejitmurthy/star-test.git
+[submodule "star-bin"]
+	path = star-bin
+	url = https://github.com/shreejitmurthy/star-bin.git
